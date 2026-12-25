@@ -1,0 +1,11 @@
+# Use the existing hydrotherm conda environment. Freeze the actual working
+# versions from export_report.json before a published release.
+numpy
+rasterio
+torch
+torchvision
+segmentation-models-pytorch
+onnx
+onnxruntime
+matplotlib
+tqdm
